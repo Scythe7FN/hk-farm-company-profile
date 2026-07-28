@@ -5,9 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#064e3b">
-    <meta name="description" content="PT. Harapan Kita Farm - Rencana Pengembangan Jangka Panjang & Proyeksi Multi-Komoditas Terintegrasi (2026 - 2031) Nusa Tenggara Barat.">
+    <meta name="description"
+        content="PT. Harapan Kita Farm - Rencana Pengembangan Jangka Panjang & Proyeksi Multi-Komoditas Terintegrasi (2026 - 2031) Nusa Tenggara Barat.">
     <meta property="og:title" content="PT. HARAPAN KITA FARM | Rencana Strategis & Proyeksi (2026 – 2031)">
-    <meta property="og:description" content="Dokumen strategis hulu-hilir agroindustri Nusa Tenggara Barat guna menjamin pertumbuhan bisnis berkelanjutan.">
+    <meta property="og:description"
+        content="Dokumen strategis hulu-hilir agroindustri Nusa Tenggara Barat guna menjamin pertumbuhan bisnis berkelanjutan.">
     <meta property="og:image" content="logo-pt.png">
     <meta property="og:type" content="website">
     <title>PT. HARAPAN KITA FARM | Rencana Strategis & Proyeksi (2026 – 2031)</title>
@@ -127,18 +129,29 @@
             </nav>
 
             <!-- Mobile Hamburger Button -->
-            <button id="mobile-menu-btn" class="md:hidden text-slate-800 focus:outline-none p-2 rounded-lg hover:bg-slate-100" aria-label="Toggle Navigation Menu">
+            <button id="mobile-menu-btn"
+                class="md:hidden text-slate-800 focus:outline-none p-2 rounded-lg hover:bg-slate-100"
+                aria-label="Toggle Navigation Menu">
                 <i class="fas fa-bars text-xl" id="menu-icon"></i>
             </button>
         </div>
 
         <!-- Mobile Navigation Drawer -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-xl border-b border-slate-200 px-6 py-4 shadow-lg transition-all duration-300">
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white/95 backdrop-blur-xl border-b border-slate-200 px-6 py-4 shadow-lg transition-all duration-300">
             <nav class="flex flex-col gap-3 font-semibold">
-                <a href="#overview" class="mobile-nav-link text-slate-700 hover:text-emerald text-xs uppercase tracking-widest py-2 border-b border-slate-100 flex items-center gap-2.5"><i class="fas fa-building text-emerald w-4 text-center"></i> Company Overview</a>
-                <a href="#visimisi" class="mobile-nav-link text-slate-700 hover:text-emerald text-xs uppercase tracking-widest py-2 border-b border-slate-100 flex items-center gap-2.5"><i class="fas fa-bullseye text-emerald w-4 text-center"></i> Visi & Misi</a>
-                <a href="#komoditas" class="mobile-nav-link text-slate-700 hover:text-emerald text-xs uppercase tracking-widest py-2 border-b border-slate-100 flex items-center gap-2.5"><i class="fas fa-seedling text-emerald w-4 text-center"></i> Pilar Komoditas</a>
-                <a href="#roadmap" class="mobile-nav-link text-slate-700 hover:text-emerald text-xs uppercase tracking-widest py-2 flex items-center gap-2.5"><i class="fas fa-route text-emerald w-4 text-center"></i> Roadmap 5 Tahun</a>
+                <a href="#overview"
+                    class="mobile-nav-link text-slate-700 hover:text-emerald text-xs uppercase tracking-widest py-2 border-b border-slate-100 flex items-center gap-2.5"><i
+                        class="fas fa-building text-emerald w-4 text-center"></i> Company Overview</a>
+                <a href="#visimisi"
+                    class="mobile-nav-link text-slate-700 hover:text-emerald text-xs uppercase tracking-widest py-2 border-b border-slate-100 flex items-center gap-2.5"><i
+                        class="fas fa-bullseye text-emerald w-4 text-center"></i> Visi & Misi</a>
+                <a href="#komoditas"
+                    class="mobile-nav-link text-slate-700 hover:text-emerald text-xs uppercase tracking-widest py-2 border-b border-slate-100 flex items-center gap-2.5"><i
+                        class="fas fa-seedling text-emerald w-4 text-center"></i> Pilar Komoditas</a>
+                <a href="#roadmap"
+                    class="mobile-nav-link text-slate-700 hover:text-emerald text-xs uppercase tracking-widest py-2 flex items-center gap-2.5"><i
+                        class="fas fa-route text-emerald w-4 text-center"></i> Roadmap 5 Tahun</a>
             </nav>
         </div>
     </header>
@@ -179,20 +192,31 @@
         </div>
 
         <!-- Right Column: Wadah Video Drone Landscape (16:9 Aspect Ratio) -->
-        <div class="w-full lg:w-1/2 flex justify-center items-center z-10 py-6">
-            <div
-                class="relative w-full max-w-xl aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white/10 bg-black/20 backdrop-blur-sm group">
+        <div class="w-full lg:w-1/2 flex flex-col justify-center items-center z-10 py-6">
+            <div class="relative w-full max-w-xl aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white/10 bg-black/20 backdrop-blur-sm group cursor-pointer"
+                id="drone-video-box" title="Klik untuk memperbesar video">
                 <!-- VIDEO DRONE LANDSCAPE -->
                 <video autoplay muted loop playsinline class="w-full h-full object-cover">
                     <source src="drone-jemur.mp4" type="video/mp4">
                 </video>
-                <div class="absolute bottom-4 left-0 right-0 text-center">
+                <!-- Zoom Overlay Icon -->
+                <div
+                    class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center pointer-events-none">
                     <span
-                        class="inline-block bg-black/60 text-white text-[10px] font-bold uppercase tracking-widest px-4 py-1.5 rounded-full backdrop-blur-md border border-white/10">
-                        <i class="fas fa-eye-dropper mr-2 text-earthy animate-pulse"></i> Drone View: Gudang sekaligus
-                        tempat penjemuran Komoditas Perkebunan di Rempek, Gangga, Lombok Utara.
+                        class="bg-black/75 text-white text-xs font-extrabold uppercase tracking-wider px-5 py-2.5 rounded-full backdrop-blur-md border border-white/20 flex items-center gap-2 shadow-2xl transform scale-95 group-hover:scale-100 transition-all">
+                        <i class="fas fa-expand-alt text-earthy"></i> Perbesar Video
                     </span>
                 </div>
+            </div>
+            <!-- Informasi Drone View di Bawah Video (Background Abu-Abu/Transparan) -->
+            <div class="mt-4 text-center max-w-xl">
+                <span
+                    class="inline-block bg-black/60 text-white text-[11px] font-medium tracking-wider px-5 py-2.5 rounded-full backdrop-blur-md border border-white/10 shadow-lg leading-relaxed cursor-pointer hover:bg-black/80 transition-all"
+                    id="drone-info-badge">
+                    <i class="fas fa-video mr-2 text-earthy animate-pulse"></i> <strong>Drone View:</strong> Gudang
+                    sekaligus
+                    tempat penjemuran Komoditas Perkebunan di Rempek, Gangga, Lombok Utara.
+                </span>
             </div>
         </div>
     </section>
@@ -762,8 +786,205 @@
         </div>
     </footer>
 
-    <!-- Script Logic Animasi Muncul / Scroll Reveal, Navigasi Mobile, & Auto Carousel -->
+    <!-- Pop-Out Lightbox Media Modal -->
+    <div id="media-modal"
+        class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-black/90 backdrop-blur-md p-4 md:p-10 transition-all duration-300 opacity-0 pointer-events-none">
+        <!-- Close Button -->
+        <button id="modal-close"
+            class="absolute top-5 right-5 text-white/80 hover:text-white text-2xl w-12 h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-all z-20 focus:outline-none shadow-lg border border-white/20"
+            aria-label="Tutup Pratinjau">
+            <i class="fas fa-times"></i>
+        </button>
+
+        <!-- Navigation Buttons (Prev / Next) -->
+        <button id="modal-prev"
+            class="absolute left-3 md:left-8 top-1/2 -translate-y-1/2 text-white/80 hover:text-white text-xl w-12 h-12 flex items-center justify-center rounded-full bg-black/50 hover:bg-black/80 backdrop-blur-md transition-all z-20 focus:outline-none shadow-xl border border-white/20 hidden"
+            aria-label="Foto Sebelumnya">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button id="modal-next"
+            class="absolute right-3 md:right-8 top-1/2 -translate-y-1/2 text-white/80 hover:text-white text-xl w-12 h-12 flex items-center justify-center rounded-full bg-black/50 hover:bg-black/80 backdrop-blur-md transition-all z-20 focus:outline-none shadow-xl border border-white/20 hidden"
+            aria-label="Foto Selanjutnya">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Container Content -->
+        <div class="relative max-w-5xl max-h-[90vh] w-full flex flex-col items-center justify-center z-10 px-2"
+            id="modal-content">
+            <img id="modal-img" src="" alt="Pratinjau Foto"
+                class="hidden max-w-full max-h-[75vh] object-contain rounded-2xl shadow-2xl border border-white/20 transition-all duration-300 scale-95">
+            <video id="modal-video" controls autoplay loop playsinline
+                class="hidden max-w-full max-h-[75vh] object-contain rounded-2xl shadow-2xl border border-white/20 transition-all duration-300 scale-95">
+                <source src="" type="video/mp4">
+            </video>
+            <div class="mt-4 flex flex-col sm:flex-row items-center justify-center gap-2 max-w-3xl">
+                <span id="modal-counter"
+                    class="hidden text-xs font-bold text-earthy bg-black/80 px-3.5 py-1 rounded-full border border-white/15 backdrop-blur-md shadow-md"></span>
+                <p id="modal-caption"
+                    class="text-white text-center text-xs md:text-sm font-semibold bg-black/70 px-6 py-2.5 rounded-full border border-white/15 backdrop-blur-md leading-relaxed shadow-xl">
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Logic Animasi Muncul / Scroll Reveal, Navigasi Mobile, Auto Carousel & Pop-Out Lightbox -->
     <script>
+        // Media Pop-Out Modal Logic
+        const mediaModal = document.getElementById('media-modal');
+        const modalImg = document.getElementById('modal-img');
+        const modalVideo = document.getElementById('modal-video');
+        const modalCaption = document.getElementById('modal-caption');
+        const modalCounter = document.getElementById('modal-counter');
+        const modalClose = document.getElementById('modal-close');
+        const modalPrev = document.getElementById('modal-prev');
+        const modalNext = document.getElementById('modal-next');
+
+        let currentGallery = [];
+        let currentGalleryIndex = 0;
+
+        function updateModalSlide() {
+            if (!currentGallery.length) return;
+            const item = currentGallery[currentGalleryIndex];
+
+            if (modalImg) {
+                modalImg.src = item.src;
+                modalImg.alt = `Foto ${currentGalleryIndex + 1} dari ${currentGallery.length}`;
+            }
+            if (modalCaption) {
+                modalCaption.classList.add('hidden');
+            }
+            if (modalCounter) {
+                modalCounter.textContent = `Foto ${currentGalleryIndex + 1} dari ${currentGallery.length}`;
+                modalCounter.classList.remove('hidden');
+            }
+        }
+
+        function nextModalSlide() {
+            if (currentGallery.length <= 1) return;
+            currentGalleryIndex = (currentGalleryIndex + 1) % currentGallery.length;
+            updateModalSlide();
+        }
+
+        function prevModalSlide() {
+            if (currentGallery.length <= 1) return;
+            currentGalleryIndex = (currentGalleryIndex - 1 + currentGallery.length) % currentGallery.length;
+            updateModalSlide();
+        }
+
+        function openGalleryModal(items, startIndex = 0) {
+            if (!mediaModal || !items || !items.length) return;
+
+            currentGallery = items;
+            currentGalleryIndex = startIndex;
+
+            if (modalVideo) {
+                modalVideo.pause();
+                modalVideo.classList.add('hidden');
+            }
+            if (modalImg) {
+                modalImg.classList.remove('hidden');
+            }
+
+            if (items.length > 1) {
+                if (modalPrev) modalPrev.classList.remove('hidden');
+                if (modalNext) modalNext.classList.remove('hidden');
+            } else {
+                if (modalPrev) modalPrev.classList.add('hidden');
+                if (modalNext) modalNext.classList.add('hidden');
+            }
+
+            updateModalSlide();
+
+            mediaModal.classList.remove('hidden');
+            setTimeout(() => {
+                mediaModal.classList.remove('opacity-0', 'pointer-events-none');
+                mediaModal.classList.add('opacity-100');
+                if (modalImg) modalImg.classList.remove('scale-95');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openVideoModal(src, caption) {
+            if (!mediaModal) return;
+
+            currentGallery = [];
+            if (modalPrev) modalPrev.classList.add('hidden');
+            if (modalNext) modalNext.classList.add('hidden');
+            if (modalCounter) modalCounter.classList.add('hidden');
+
+            if (modalImg) modalImg.classList.add('hidden');
+            if (modalVideo) {
+                const sourceEl = modalVideo.querySelector('source');
+                if (sourceEl) sourceEl.src = src;
+                modalVideo.load();
+                modalVideo.play();
+                modalVideo.classList.remove('hidden');
+            }
+
+            if (modalCaption) {
+                modalCaption.textContent = caption || '';
+                modalCaption.classList.remove('hidden');
+            }
+            mediaModal.classList.remove('hidden');
+
+            setTimeout(() => {
+                mediaModal.classList.remove('opacity-0', 'pointer-events-none');
+                mediaModal.classList.add('opacity-100');
+                if (modalVideo) modalVideo.classList.remove('scale-95');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            if (!mediaModal) return;
+            mediaModal.classList.add('opacity-0', 'pointer-events-none');
+            mediaModal.classList.remove('opacity-100');
+            if (modalImg) modalImg.classList.add('scale-95');
+            if (modalVideo) {
+                modalVideo.classList.add('scale-95');
+                modalVideo.pause();
+            }
+            setTimeout(() => {
+                mediaModal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }, 300);
+        }
+
+        if (modalClose) modalClose.addEventListener('click', closeModal);
+        if (modalPrev) modalPrev.addEventListener('click', (e) => { e.stopPropagation(); prevModalSlide(); });
+        if (modalNext) modalNext.addEventListener('click', (e) => { e.stopPropagation(); nextModalSlide(); });
+
+        if (mediaModal) {
+            mediaModal.addEventListener('click', (e) => {
+                if (e.target === mediaModal || e.target.id === 'modal-content') {
+                    closeModal();
+                }
+            });
+
+            // Touch Swipe inside Modal for mobile
+            let modalStartX = 0;
+            mediaModal.addEventListener('touchstart', (e) => {
+                modalStartX = e.touches[0].clientX;
+            }, { passive: true });
+
+            mediaModal.addEventListener('touchend', (e) => {
+                const modalEndX = e.changedTouches[0].clientX;
+                const diffX = modalStartX - modalEndX;
+                if (Math.abs(diffX) > 40 && currentGallery.length > 1) {
+                    if (diffX > 0) nextModalSlide();
+                    else prevModalSlide();
+                }
+            }, { passive: true });
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (mediaModal && !mediaModal.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeModal();
+                if (e.key === 'ArrowRight') nextModalSlide();
+                if (e.key === 'ArrowLeft') prevModalSlide();
+            }
+        });
+
         // Mobile Navigation Drawer Handler
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -897,9 +1118,47 @@
         }
 
         document.addEventListener('DOMContentLoaded', () => {
+            // Init carousels
             document.querySelectorAll('.carousel-container, .hero-slider-container').forEach(container => {
                 initCarousel(container, 3000);
+
+                // Bind click pop-out events to all carousel images within this container
+                const carouselImages = Array.from(container.querySelectorAll('.carousel-track img'));
+                if (!carouselImages.length) return;
+
+                const galleryItems = carouselImages.map(img => ({
+                    src: img.src,
+                    caption: img.alt || 'Dokumentasi PT. Harapan Kita Farm'
+                }));
+
+                carouselImages.forEach((img, index) => {
+                    img.classList.add('cursor-pointer');
+                    let touchMoved = false;
+                    img.addEventListener('touchmove', () => { touchMoved = true; }, { passive: true });
+                    img.addEventListener('touchstart', () => { touchMoved = false; }, { passive: true });
+                    img.addEventListener('click', () => {
+                        if (touchMoved) return;
+                        openGalleryModal(galleryItems, index);
+                    });
+                });
             });
+
+            // Bind click pop-out events for Drone Video and Info Badge
+            const droneBox = document.getElementById('drone-video-box');
+            const droneBadge = document.getElementById('drone-info-badge');
+            const droneCaption = 'Drone View: Gudang sekaligus tempat penjemuran Komoditas Perkebunan di Rempek, Gangga, Lombok Utara.';
+
+            if (droneBox) {
+                droneBox.addEventListener('click', () => {
+                    openVideoModal('drone-jemur.mp4', droneCaption);
+                });
+            }
+
+            if (droneBadge) {
+                droneBadge.addEventListener('click', () => {
+                    openVideoModal('drone-jemur.mp4', droneCaption);
+                });
+            }
         });
     </script>
 </body>
