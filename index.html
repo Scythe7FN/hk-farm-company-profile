@@ -842,6 +842,15 @@
         let currentGallery = [];
         let currentGalleryIndex = 0;
 
+        let isModalPushed = false;
+
+        function pushModalHistoryState() {
+            if (!isModalPushed) {
+                history.pushState({ modalOpen: true }, '');
+                isModalPushed = true;
+            }
+        }
+
         function updateModalSlide() {
             if (!currentGallery.length) return;
             const item = currentGallery[currentGalleryIndex];
@@ -873,6 +882,8 @@
 
         function openGalleryModal(items, startIndex = 0) {
             if (!mediaModal || !items || !items.length) return;
+
+            pushModalHistoryState();
 
             currentGallery = items;
             currentGalleryIndex = startIndex;
@@ -907,6 +918,8 @@
         function openVideoModal(src, caption) {
             if (!mediaModal) return;
 
+            pushModalHistoryState();
+
             currentGallery = [];
             if (modalPrev) modalPrev.classList.add('hidden');
             if (modalNext) modalNext.classList.add('hidden');
@@ -935,8 +948,9 @@
             document.body.style.overflow = 'hidden';
         }
 
-        function closeModal() {
-            if (!mediaModal) return;
+        function closeModal(triggerHistoryBack = true) {
+            if (!mediaModal || mediaModal.classList.contains('hidden')) return;
+
             mediaModal.classList.add('opacity-0', 'pointer-events-none');
             mediaModal.classList.remove('opacity-100');
             if (modalImg) modalImg.classList.add('scale-95');
@@ -948,7 +962,21 @@
                 mediaModal.classList.add('hidden');
                 document.body.style.overflow = '';
             }, 300);
+
+            if (isModalPushed) {
+                isModalPushed = false;
+                if (triggerHistoryBack) {
+                    history.back();
+                }
+            }
         }
+
+        // Intercept browser / HP physical Back button
+        window.addEventListener('popstate', () => {
+            if (mediaModal && !mediaModal.classList.contains('hidden')) {
+                closeModal(false);
+            }
+        });
 
         if (modalClose) modalClose.addEventListener('click', closeModal);
         if (modalPrev) modalPrev.addEventListener('click', (e) => { e.stopPropagation(); prevModalSlide(); });
