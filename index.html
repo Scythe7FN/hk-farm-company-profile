@@ -103,7 +103,7 @@
     <header class="fixed w-full z-50 glass-header border-b border-slate-100">
         <div class="container mx-auto px-6 h-20 flex items-center justify-between">
             <div class="flex items-center gap-3">
-                <img src="logo-pt.png" class="h-11 w-auto object-contain" alt="Logo PT Harapan Kita Farm">
+                <img src="logo-pt.png" class="h-11 w-auto object-contain" alt="Logo PT Harapan Kita Farm" decoding="async">
                 <div class="flex flex-col leading-none">
                     <span class="text-lg font-extrabold tracking-tighter text-emerald uppercase">PT. HARAPAN KITA
                         FARM</span>
@@ -196,7 +196,7 @@
             <div class="relative w-full max-w-xl aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white/10 bg-black/20 backdrop-blur-sm group cursor-pointer"
                 id="drone-video-box" title="Klik untuk memperbesar video">
                 <!-- VIDEO DRONE LANDSCAPE -->
-                <video autoplay muted loop playsinline class="w-full h-full object-cover">
+                <video autoplay muted loop playsinline preload="metadata" class="w-full h-full object-cover">
                     <source src="drone-jemur.mp4" type="video/mp4">
                 </video>
                 <!-- Zoom Overlay Icon -->
@@ -214,8 +214,7 @@
                     class="inline-block bg-black/60 text-white text-[11px] font-medium tracking-wider px-5 py-2.5 rounded-full backdrop-blur-md border border-white/10 shadow-lg leading-relaxed cursor-pointer hover:bg-black/80 transition-all"
                     id="drone-info-badge">
                     <i class="fas fa-video mr-2 text-earthy animate-pulse"></i> <strong>Drone View:</strong> Gudang
-                    sekaligus
-                    tempat penjemuran Komoditas Perkebunan di Rempek, Gangga, Lombok Utara.
+                    sekaligus tempat penjemuran Komoditas Perkebunan di Rempek, Gangga, Lombok Utara.
                 </span>
             </div>
         </div>
@@ -251,21 +250,21 @@
                         class="relative rounded-[2.5rem] overflow-hidden shadow-xl border border-slate-200 group carousel-container">
                         <div class="carousel-track flex h-80 transition-transform duration-700 ease-in-out">
                             <img src="kemitraan-petani-1.jpeg" class="w-full h-80 object-cover shrink-0 min-w-full"
-                                alt="Kemitraan Petani 1">
+                                alt="Kemitraan Petani 1" loading="eager" decoding="async">
                             <img src="kemitraan-petani-2.jpeg" class="w-full h-80 object-cover shrink-0 min-w-full"
-                                alt="Kemitraan Petani 2">
+                                alt="Kemitraan Petani 2" loading="lazy" decoding="async">
                             <img src="kemitraan-petani-3.jpeg" class="w-full h-80 object-cover shrink-0 min-w-full"
-                                alt="Kemitraan Petani 3">
+                                alt="Kemitraan Petani 3" loading="lazy" decoding="async">
                             <img src="kemitraan-petani-4.jpeg" class="w-full h-80 object-cover shrink-0 min-w-full"
-                                alt="Kemitraan Petani 4">
+                                alt="Kemitraan Petani 4" loading="lazy" decoding="async">
                             <img src="kemitraan-petani-5.jpeg" class="w-full h-80 object-cover shrink-0 min-w-full"
-                                alt="Kemitraan Petani 5">
+                                alt="Kemitraan Petani 5" loading="lazy" decoding="async">
                             <img src="kemitraan-petani-6.jpeg" class="w-full h-80 object-cover shrink-0 min-w-full"
-                                alt="Kemitraan Petani 6">
+                                alt="Kemitraan Petani 6" loading="lazy" decoding="async">
                             <img src="kemitraan-petani-7.jpeg" class="w-full h-80 object-cover shrink-0 min-w-full"
-                                alt="Kemitraan Petani 7">
+                                alt="Kemitraan Petani 7" loading="lazy" decoding="async">
                             <img src="kemitraan-petani-8.jpeg" class="w-full h-80 object-cover shrink-0 min-w-full"
-                                alt="Kemitraan Petani 8">
+                                alt="Kemitraan Petani 8" loading="lazy" decoding="async">
                         </div>
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent pointer-events-none">
@@ -302,17 +301,17 @@
         <div class="absolute inset-0 z-0 overflow-hidden">
             <div class="carousel-track flex w-full h-full transition-transform duration-1000 ease-in-out">
                 <img src="pohon-kopi-bg-1.jpeg" class="w-full h-full object-cover shrink-0 min-w-full"
-                    alt="Pohon Kopi Background 1">
+                    alt="Pohon Kopi Background 1" loading="eager" decoding="async">
                 <img src="pohon-kopi-bg-2.jpeg" class="w-full h-full object-cover shrink-0 min-w-full"
-                    alt="Pohon Kopi Background 2">
+                    alt="Pohon Kopi Background 2" loading="lazy" decoding="async">
                 <img src="pohon-kopi-bg-3.jpeg" class="w-full h-full object-cover shrink-0 min-w-full"
-                    alt="Pohon Kopi Background 3">
+                    alt="Pohon Kopi Background 3" loading="lazy" decoding="async">
                 <img src="pohon-kopi-bg-4.jpeg" class="w-full h-full object-cover shrink-0 min-w-full"
-                    alt="Pohon Kopi Background 4">
+                    alt="Pohon Kopi Background 4" loading="lazy" decoding="async">
                 <img src="pohon-kopi-bg-5.jpeg" class="w-full h-full object-cover shrink-0 min-w-full"
-                    alt="Pohon Kopi Background 5">
+                    alt="Pohon Kopi Background 5" loading="lazy" decoding="async">
                 <img src="pohon-kopi-bg-6.jpeg" class="w-full h-full object-cover shrink-0 min-w-full"
-                    alt="Pohon Kopi Background 6">
+                    alt="Pohon Kopi Background 6" loading="lazy" decoding="async">
             </div>
             <div class="absolute inset-0 bg-emerald-950/45 backdrop-blur-[2px]"></div>
             <div class="absolute inset-0 bg-gradient-to-br from-black/50 via-emerald-950/30 to-black/50"></div>
@@ -433,15 +432,15 @@
                         <div class="relative w-full h-52 overflow-hidden group carousel-container">
                             <div class="carousel-track flex h-52 transition-transform duration-700 ease-in-out">
                                 <img src="kopi-sortasi-1.jpeg" class="w-full h-52 object-cover shrink-0 min-w-full"
-                                    alt="Pemrosesan Kopi HK Farm 1">
+                                    alt="Pemrosesan Kopi HK Farm 1" loading="eager" decoding="async">
                                 <img src="kopi-sortasi-2.jpeg" class="w-full h-52 object-cover shrink-0 min-w-full"
-                                    alt="Pemrosesan Kopi HK Farm 2">
+                                    alt="Pemrosesan Kopi HK Farm 2" loading="lazy" decoding="async">
                                 <img src="kopi-sortasi-3.jpeg" class="w-full h-52 object-cover shrink-0 min-w-full"
-                                    alt="Pemrosesan Kopi HK Farm 3">
+                                    alt="Pemrosesan Kopi HK Farm 3" loading="lazy" decoding="async">
                                 <img src="kopi-sortasi-4.jpeg" class="w-full h-52 object-cover shrink-0 min-w-full"
-                                    alt="Pemrosesan Kopi HK Farm 4">
+                                    alt="Pemrosesan Kopi HK Farm 4" loading="lazy" decoding="async">
                                 <img src="kopi-sortasi-5.jpeg" class="w-full h-52 object-cover shrink-0 min-w-full"
-                                    alt="Pemrosesan Kopi HK Farm 5">
+                                    alt="Pemrosesan Kopi HK Farm 5" loading="lazy" decoding="async">
                             </div>
                             <div
                                 class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none">
@@ -475,11 +474,11 @@
                         <div class="relative w-full h-52 overflow-hidden group carousel-container">
                             <div class="carousel-track flex h-52 transition-transform duration-700 ease-in-out">
                                 <img src="komiditas-premium-1.jpeg" class="w-full h-52 object-cover shrink-0 min-w-full"
-                                    alt="Komoditas Premium 1">
+                                    alt="Komoditas Premium 1" loading="eager" decoding="async">
                                 <img src="komiditas-premium-2.jpeg" class="w-full h-52 object-cover shrink-0 min-w-full"
-                                    alt="Komoditas Premium 2">
+                                    alt="Komoditas Premium 2" loading="lazy" decoding="async">
                                 <img src="komiditas-premium-3.jpeg" class="w-full h-52 object-cover shrink-0 min-w-full"
-                                    alt="Komoditas Premium 3">
+                                    alt="Komoditas Premium 3" loading="lazy" decoding="async">
                             </div>
                             <div
                                 class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none">
@@ -513,11 +512,11 @@
                         <div class="relative w-full h-52 overflow-hidden group carousel-container">
                             <div class="carousel-track flex h-52 transition-transform duration-700 ease-in-out">
                                 <img src="hortikultura-premium-1.jpeg"
-                                    class="w-full h-52 object-cover shrink-0 min-w-full" alt="Hortikultura Premium 1">
+                                    class="w-full h-52 object-cover shrink-0 min-w-full" alt="Hortikultura Premium 1" loading="eager" decoding="async">
                                 <img src="hortikultura-premium-2.jpeg"
-                                    class="w-full h-52 object-cover shrink-0 min-w-full" alt="Hortikultura Premium 2">
+                                    class="w-full h-52 object-cover shrink-0 min-w-full" alt="Hortikultura Premium 2" loading="lazy" decoding="async">
                                 <img src="hortikultura-premium-3.jpeg"
-                                    class="w-full h-52 object-cover shrink-0 min-w-full" alt="Hortikultura Premium 3">
+                                    class="w-full h-52 object-cover shrink-0 min-w-full" alt="Hortikultura Premium 3" loading="lazy" decoding="async">
                             </div>
                             <div
                                 class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none">
@@ -612,25 +611,25 @@
                                     <div class="carousel-track flex h-48 transition-transform duration-700 ease-in-out">
                                         <img src="kopi-jemur-1.jpeg"
                                             class="w-full h-48 object-cover shrink-0 min-w-full"
-                                            alt="Lapangan Penjemuran 1">
+                                            alt="Lapangan Penjemuran 1" loading="eager" decoding="async">
                                         <img src="kopi-jemur-2.jpeg"
                                             class="w-full h-48 object-cover shrink-0 min-w-full"
-                                            alt="Lapangan Penjemuran 2">
+                                            alt="Lapangan Penjemuran 2" loading="lazy" decoding="async">
                                         <img src="kopi-jemur-3.jpeg"
                                             class="w-full h-48 object-cover shrink-0 min-w-full"
-                                            alt="Lapangan Penjemuran 3">
+                                            alt="Lapangan Penjemuran 3" loading="lazy" decoding="async">
                                         <img src="kopi-jemur-4.jpeg"
                                             class="w-full h-48 object-cover shrink-0 min-w-full"
-                                            alt="Lapangan Penjemuran 4">
+                                            alt="Lapangan Penjemuran 4" loading="lazy" decoding="async">
                                         <img src="kopi-jemur-5.jpeg"
                                             class="w-full h-48 object-cover shrink-0 min-w-full"
-                                            alt="Lapangan Penjemuran 5">
+                                            alt="Lapangan Penjemuran 5" loading="lazy" decoding="async">
                                         <img src="kopi-jemur-6.jpeg"
                                             class="w-full h-48 object-cover shrink-0 min-w-full"
-                                            alt="Lapangan Penjemuran 6">
+                                            alt="Lapangan Penjemuran 6" loading="lazy" decoding="async">
                                         <img src="kopi-jemur-7.jpeg"
                                             class="w-full h-48 object-cover shrink-0 min-w-full"
-                                            alt="Lapangan Penjemuran 7">
+                                            alt="Lapangan Penjemuran 7" loading="lazy" decoding="async">
                                     </div>
                                     <div
                                         class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none">
@@ -787,7 +786,7 @@
         <div
             class="container mx-auto px-6 max-w-6xl flex flex-col md:flex-row justify-between items-center gap-6 text-[11px] font-black uppercase tracking-[0.2em]">
             <div class="flex items-center gap-3">
-                <img src="logo-pt.png" class="h-10 w-auto object-contain" alt="Logo PT Harapan Kita Farm">
+                <img src="logo-pt.png" class="h-10 w-auto object-contain" alt="Logo PT Harapan Kita Farm" loading="lazy" decoding="async">
                 <span class="text-slate-700">PT. <span class="text-emerald font-black">HARAPAN KITA FARM</span> &copy;
                     2026. All Rights Reserved.</span>
             </div>
@@ -827,7 +826,7 @@
             id="modal-content">
             <img id="modal-img" src="" alt="Pratinjau Foto"
                 class="hidden max-w-full max-h-[75vh] object-contain rounded-2xl shadow-2xl border border-white/20 transition-all duration-300 scale-95">
-            <video id="modal-video" controls autoplay loop playsinline
+            <video id="modal-video" controls autoplay loop playsinline preload="none"
                 class="hidden max-w-full max-h-[75vh] object-contain rounded-2xl shadow-2xl border border-white/20 transition-all duration-300 scale-95">
                 <source src="" type="video/mp4">
             </video>
@@ -1108,6 +1107,13 @@
                 currentIndex = (index + slides.length) % slides.length;
                 track.style.transform = `translateX(-${currentIndex * 100}%)`;
                 updateDots();
+
+                // Smart Preload: Eagerly load the next upcoming slide image
+                const nextIndex = (currentIndex + 1) % slides.length;
+                const nextImg = slides[nextIndex]?.querySelector('img');
+                if (nextImg && nextImg.getAttribute('loading') === 'lazy') {
+                    nextImg.removeAttribute('loading');
+                }
             }
 
             function nextSlide() {
